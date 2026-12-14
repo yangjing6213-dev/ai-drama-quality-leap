@@ -67,9 +67,11 @@ npx --yes skills add yangjing6213-dev/ai-drama-quality-leap --skill ai-drama-qua
 如果你不想运行一键安装命令：
 
 1. 在 GitHub 仓库页面下载 ZIP 并解压。
-2. 打开 Windows 文件资源管理器，在地址栏输入 %USERPROFILE%\.codex\skills；如果文件夹不存在，就先新建它。
+2. 打开 Windows 文件资源管理器，在地址栏输入 %USERPROFILE%\.agents\skills；如果文件夹不存在，就先新建它。
 3. 新建文件夹 ai-drama-quality-leap，把仓库里的 SKILL.md 放入其中。
-4. 检查最后的文件位置是 %USERPROFILE%\.codex\skills\ai-drama-quality-leap\SKILL.md。
+4. 检查最后的文件位置是 %USERPROFILE%\.agents\skills\ai-drama-quality-leap\SKILL.md。
+
+如果 Codex 已经能选择并使用这个同名 Skill，就不必再手动复制一份。
 5. 重启 Codex，再新开一个对话输入 $ai-drama-quality-leap。
 
 ## 三、开始使用
