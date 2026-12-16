@@ -128,6 +128,16 @@ Script or scene:
 
 For other agents, use their documented method to activate an installed Skill. The full usage guide is currently in [Chinese](USAGE.md).
 
+#### Two-shot exercise: Where did the cup go?
+
+This is a written exercise, not a Skill run or a generated video.
+
+- **Shot 1 ends (medium shot):** She lifts a white cup in her right hand. The cup is off the table. She hasn't taken a sip.
+- **Shot 2 opens, version A (close-up):** The cup is still in her right hand, off the table.
+- **Shot 2 opens, version B (same close-up):** The cup is back on the table and her right hand is empty. We didn't see her put it down, and there's no indication of a time jump.
+
+Which opening breaks continuity? **B.** Compare the last moment of shot 1 with the first moment of shot 2. A tighter frame is fine; the cup returning to the table without explanation is the error. To check two of your own shots, use the request above and ask the Skill to compare the ending action and the opening prop state.
+
 ## A simple workflow
 
 ```text
